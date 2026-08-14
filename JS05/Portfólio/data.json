@@ -1,0 +1,76 @@
+{
+    "perfil": {
+        "nome": "Mariana da Silva",
+        "subtitulo": "💻 Estudante de Desenvolvimento Web | 1º Semestre",
+        "badges": [
+            "📍 Matias Barbosa",
+            "🎯 Evoluir",
+            "📚 Análise em Desenvolvimento de Sistemas",
+            "🚀 Em aprendizado"
+        ]
+    },
+    "conhecimentos": [
+        {
+            "nome": "HTML5",
+            "icone": "html5.svg",
+            "status": "📖Estudando",
+            "statusTexto": "📖Estudando"
+        },
+        {
+            "nome": "CSS3",
+            "icone": "css3.svg",
+            "status": "Estudando",
+            "statusTexto": "📖Estudando"
+        },
+        {
+            "nome": "JavaScript",
+            "icone": "javascript.svg",
+            "status": "estudando",
+            "statusTexto": "📖 Estudando"
+        },
+        {
+            "nome": "Git",
+            "icone": "git.svg",
+            "status": "estudando",
+            "statusTexto": "📖 Estudando"
+        },
+        {
+            "nome": "GitHub",
+            "icone": "github.svg",
+            "status": "estudando",
+            "statusTexto": "📖 Estudando"
+        },
+        {
+            "nome": "VS Code",
+            "icone": "vscode.svg",
+            "status": "concluido",
+            "statusTexto": "📖 Estudando"
+        }
+    ],
+    "projetos": [
+        {
+            "titulo": "Calculadora JS",
+            "icone": "🧮",
+            "descricao": "Calculadora com operações básicas",
+            "link": null
+        },
+        {
+            "titulo": "Verificador de Idade",
+            "icone": "🎂",
+            "descricao": "Descobre se você é maior de idade",
+            "link": null
+        },
+        {
+            "titulo": "Jogo da Adivinhação",
+            "icone": "🎯",
+            "descricao": "Tente adivinhar o número secreto",
+            "link": null
+        },
+        {
+            "titulo": "Lista de Tarefas",
+            "icone": "📋",
+            "descricao": "CRUD simples com JavaScript",
+            "link": null
+        }
+    ]
+}
